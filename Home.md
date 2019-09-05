@@ -8,3 +8,6 @@ _To carve wax, the proper size and shape of block or tube is chosen, in the pref
 _Carving wax is a smooth, non-brittle wax designed for carving and/or machining. Although the formulas for most commercial waxes are proprietary, most suppliers will state that hard waxes are some blend of waxes and plastics. This family of waxes has a hardness and consistency of plastic or softer wood. They can be cut or carved with knives, files and rotary or machine tools. To illustrate the usefulness of this type of wax, if one were to get a candle, mount it on a lathe and feed a tool into it, the wax would slough off like butter, stick to the tool and make a mess. Hard wax, on the other hand, will machine more like soft aluminum, giving fine edges and a fine finish if worked properly._
 
 _Waxes come in a wide variety of shapes: blocks, sheets, rods and tubes, and in recent times there are even extruded shapes available. The rods are useful for lathe turning, among other things, and the tubes are useful for making rings in jewelry work. The tubes are available in various sizes, and also with a flat top, which is useful for signet rings._
+
+## images 
+![turbines made of wax](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/turbine2.jpg)
