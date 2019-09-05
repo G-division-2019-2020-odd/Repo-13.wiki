@@ -11,3 +11,4 @@ _Waxes come in a wide variety of shapes: blocks, sheets, rods and tubes, and in 
 
 ## images 
 ![turbines made of wax](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/turbine2.jpg)
+![sakkk](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/download%20(2).jpg)
