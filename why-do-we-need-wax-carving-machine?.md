@@ -1,0 +1,1 @@
+# According to on going human generation we are more fascinated towards beautiful things that carved out of wax .carved wax are also beautiful things so there is need for creating machine that can carve wax and give shape to it
