@@ -12,7 +12,7 @@ _**_Waxes come in a wide variety of shapes: blocks, sheets, rods and tubes, and 
 
 # more related information of the machine**_
 _**![image of the machine](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/download%20(2).jpg)**_
-_**[video on machine carving](https://www.youtube.com/watch?v=lqAkY9mBA4U)**_
+# _**[video on machine carving](https://www.youtube.com/watch?v=lqAkY9mBA4U)**_
 
 _**## How does it work?**_
 _****_The WaxRing system is a combination of the 123WaxRing Wizard in the DeskProto CAM software and the 123WaxRing Fixture for your milling machine._****_
@@ -25,5 +25,5 @@ _****_The system accepts jewelry designs from any 3D CAD system, for instance Rh
 _****_Note: the fixture works well with the Roland MDX-40, however on the new MDX-40A the rotation axis is too far to the left, positioning the fixture partially outside the machine's working area._****_
 
 
-[123Wax Carving machine](https://youtu.be/Oe478m00EFc)
+# [123Wax Carving machine](https://youtu.be/Oe478m00EFc)
 
