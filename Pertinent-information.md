@@ -12,4 +12,5 @@ _Waxes come in a wide variety of shapes: blocks, sheets, rods and tubes, and in 
 
 # more related information of the machine
 
-[related video](https://www.youtube.com/watch?v=lqAkY9mBA4U)
+|[related video](https://www.youtube.com/watch?v=lqAkY9mBA4U)|
+|--------------|
