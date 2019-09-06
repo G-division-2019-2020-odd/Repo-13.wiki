@@ -28,8 +28,6 @@ _****_Note: the fixture works well with the Roland MDX-40, however on the new MD
 
 ![Visuals of the machine](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(3).png)
 ![turbines](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/PumpImpellers.jpg)
-|Four axis machining of pump impellers.After verifying that the tool path is correct, the finished parts are used in a lost wax casting process to make the final part out of metal.|
-|---------------------------------------------------------------------------------------------------------------------
--------------------------------------------------------------|
+## Four axis machining of pump impellers.After verifying that the tool path is correct, the finished parts are used in a lost wax casting process to make the final part out of metal.
 
 
