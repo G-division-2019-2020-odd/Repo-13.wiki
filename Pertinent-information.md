@@ -26,3 +26,4 @@ _****_Note: the fixture works well with the Roland MDX-40, however on the new MD
 
 # [123Wax Carving machine](https://youtu.be/Oe478m00EFc)
 
+![Visuals of the machine](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(3).png)
