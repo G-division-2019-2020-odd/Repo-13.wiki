@@ -11,6 +11,5 @@ _Carving wax is a smooth, non-brittle wax designed for carving and/or machining.
 _Waxes come in a wide variety of shapes: blocks, sheets, rods and tubes, and in recent times there are even extruded shapes available. The rods are useful for lathe turning, among other things, and the tubes are useful for making rings in jewelry work. The tubes are available in various sizes, and also with a flat top, which is useful for signet rings._
 
 # more related information of the machine
-
-|[related video](https://www.youtube.com/watch?v=lqAkY9mBA4U)|
-|--------------|
+![image of the machine](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/download%20(2).jpg)
+[video on machine carving](https://www.youtube.com/watch?v=lqAkY9mBA4U)
