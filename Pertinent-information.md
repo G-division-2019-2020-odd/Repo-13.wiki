@@ -25,3 +25,5 @@ _****_The system accepts jewelry designs from any 3D CAD system, for instance Rh
 _****_Note: the fixture works well with the Roland MDX-40, however on the new MDX-40A the rotation axis is too far to the left, positioning the fixture partially outside the machine's working area._****_
 
 
+[123Wax Carving machine](https://youtu.be/Oe478m00EFc)
+
