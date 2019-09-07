@@ -38,4 +38,13 @@ _****_Note: the fixture works well with the Roland MDX-40, however on the new MD
 ![jfhhdfh](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(10).png)
 
 # [Deskproto jwx30 wizard](https://www.youtube.com/watch?v=DYyz6ryOPjY) 
+****_DeskProto will allow you to machine 3D geometry (STL file), 2D drawing (DXF file, AI, EPS) as well as 3D reliefs based on photos (any bitmap file). It is not possible to create new geometry in DeskProto (it is not a CAD software)._****
+
+****_Typical steps to create a NC program: Import geometry (Files or formats like .stl or .dxf) – Edit geometry (translate, rotate etc) – Enter milling parameters (strategy, type of cutting tool, speeds, precision, etc)._****
+
+****_Then DeskProto will calculate the resulting milling paths that you can export creating a .cnc file._****
+
+****_This file uses Gcode, computer numerical control (CNC) programming language. It’s basically a series of instructions on where, how fast and through what path the cutting tool has to move. The most common situation is that a cutting tool is moved according to these instructions, cutting away excess material to leave only the finished workpiece. _****
+
+****_Finally you will import this file (.cnc) in wimpc to drive the fablab’s milling machine …_****
 ![wiard](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(4).png)
