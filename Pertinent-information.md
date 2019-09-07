@@ -35,6 +35,13 @@ _****_The system accepts jewelry designs from any 3D CAD system, for instance, R
 _****_Note: the fixture works well with the Roland MDX-40, however on the new MDX-40A the rotation axis is too far to the left, positioning the fixture partially outside the machine's working area._****_
 
 # [Wax portrait engraving machine](https://www.youtube.com/watch?v=9rz59-13-bo)
+
+_**The whole machine is welded with thick square seamless steel structure; the stability is excellent, not easy to be deformed. Three-axis adopt high precision square orbit; X and Y axes adopt rack and pinion transmission, fast working, high efficiency, and low cost. Z-axis adopts a ball screw.**_
+ _**High power spindles have constant power, low noises, and super-strong cutting force, which improve working efficiency greatly.**_
+ _**Famous brand drivers and motors have characteristics such as powerful strength, fast processing speed.**_
+ _**Well compatibility: CAD/CAM designing software e.g. Type 3/ Artcam/ Castmate/ Wentai etc.**_
+_**Has the function of re-carving after break point and power failure,Has the function of forecasting process time.**_
+_**The perfect oil lubrication system makes maintenance much easier. And electric limit switch on all axis, make the sure machine running well.**_
 ![jfhhdfh](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(10).png)
 
 # [Deskproto jwx30 wizard](https://www.youtube.com/watch?v=DYyz6ryOPjY) 
