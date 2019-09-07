@@ -35,6 +35,7 @@ _****_The system accepts jewelry designs from any 3D CAD system, for instance, R
 _****_Note: the fixture works well with the Roland MDX-40, however on the new MDX-40A the rotation axis is too far to the left, positioning the fixture partially outside the machine's working area._****_
 
 # [Wax portrait engraving machine](https://www.youtube.com/watch?v=9rz59-13-bo)
+![jfhhdfh](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(10).png)
 
 # [Deskproto jwx30 wizard](https://www.youtube.com/watch?v=DYyz6ryOPjY) 
 ![wiard](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(4).png)
