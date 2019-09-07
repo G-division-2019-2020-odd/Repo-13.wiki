@@ -34,6 +34,8 @@ _****_Watch the short movie above, which shows you the complete process._****_
 _****_The system accepts jewelry designs from any 3D CAD system, for instance, Rhino, Jewelcad, Matrix, 3Design. Toolpaths also can be generated for any CNC milling machine. The fixture has been made to fit the Roland Jewela machine (JWX-10), however, with an Adapter, many other machines can be used as well (rotation axis needed)._****_
 _****_Note: the fixture works well with the Roland MDX-40, however on the new MDX-40A the rotation axis is too far to the left, positioning the fixture partially outside the machine's working area._****_
 
+![jfdfskh](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(19).png)
+
 # [Wax portrait engraving machine](https://www.youtube.com/watch?v=9rz59-13-bo)
 
 _**The whole machine is welded with thick square seamless steel structure; the stability is excellent, not easy to be deformed. Three-axis adopt high precision square orbit; X and Y axes adopt rack and pinion transmission, fast working, high efficiency, and low cost. Z-axis adopts a ball screw.**_
