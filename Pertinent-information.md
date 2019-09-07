@@ -24,7 +24,7 @@ _**_Waxes come in a wide variety of shapes: blocks, sheets, rods and tubes, and 
 * **Wax portrait engraving machine.**
 * **Deskproto JWX30 wizard to machine jewelry wax models.**
 
-# 123 wax ring carving  machine
+# [123 Wax ring Carving machine](https://youtu.be/Oe478m00EFc)
 _****_The WaxRing system is a combination of the 123WaxRing Wizard in the DeskProto CAM software and the 123WaxRing Fixture for your milling machine._****_
 
 _****_The WaxRing fixture offers two clamping planes, with two positioning pins each. Pre-shaped wax disks are available that exactly fit these pins, they can be clamped onto the fixture using one screw. The ring model is then machined from three sides: side 1 and 2 lying flat on the horizontal clamping surface, side 3 (rotation axis machining) on the vertical clamping surface. This is a very easy process with very accurate results._****_
@@ -34,7 +34,6 @@ _****_Watch the short movie above, which shows you the complete process._****_
 _****_The system accepts jewelry designs from any 3D CAD system, for instance, Rhino, Jewelcad, Matrix, 3Design. Toolpaths also can be generated for any CNC milling machine. The fixture has been made to fit the Roland Jewela machine (JWX-10), however, with an Adapter, many other machines can be used as well (rotation axis needed)._****_
 _****_Note: the fixture works well with the Roland MDX-40, however on the new MDX-40A the rotation axis is too far to the left, positioning the fixture partially outside the machine's working area._****_
 
+# [Wax portrait engraving machine](https://www.youtube.com/watch?v=9rz59-13-bo)
 
-# [#123 Waxring Carving machine#](https://youtu.be/Oe478m00EFc)
-
-# Wax portrait engraving machine
+# [Deskproto jwx30 wizard](https://www.youtube.com/watch?v=DYyz6ryOPjY) 
