@@ -37,3 +37,4 @@ _****_Note: the fixture works well with the Roland MDX-40, however on the new MD
 # [Wax portrait engraving machine](https://www.youtube.com/watch?v=9rz59-13-bo)
 
 # [Deskproto jwx30 wizard](https://www.youtube.com/watch?v=DYyz6ryOPjY) 
+![wiard](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(4).png)
