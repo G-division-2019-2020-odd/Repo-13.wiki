@@ -1,11 +1,11 @@
 # What is the need for this machine?
-### **_ According to ongoing human generation we are more fascinated towards beautiful things that carved out of wax .carved wax are also beautiful things so there is the need for creating a machine that can carve wax and give shape to it  _**
+### **_ It's so difficult to carve things made out of WAX. Hence there is necessary to make these works easy and fast, which can be done using our engineering skills and machines. SO it's necessary to invent such machines._**
 
 ![wax exape](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/JMU01_stills_01.jpg)
 **_The above image is an example for wax carved out off machine_**
 
 # Introduction
-_**_Wax carving**__ is the shaping of wax using tools usually associated with machining: rotary tools, saws, files and burins or gravers. Actual knives can be used and most certainly are, but the hardness of the material is such that they are not the ideal tool, generally._**_
+_**Wax carving is the shaping of wax using tools usually associated with machining: rotary tools, saws, files and burins or gravers. Actual knives can be used and most certainly are, but the hardness of the material is such that they are not the ideal tool, generally.**_
 
 _**_To carve wax, the proper size, and shape of block or tube are chosen, in the preferred hardness, and cut to rough size, as needed. Then the design is generally drawn or laid out on that, and saws, files or machine tools are used to work the wax into a finished product. The wax is easily taken to a fine finish, in the end, using a bit of nylon stocking or steel wool. After the wax product is finished, it may be molded or used in the lost wax casting process to create a final cast product._**_
 
@@ -15,9 +15,9 @@ _**_Carving wax is a smooth, non-brittle wax designed for carving and/or machini
 _**_Waxes come in a wide variety of shapes: blocks, sheets, rods and tubes, and in recent times there are even extruded shapes available. The rods are useful for lathe turning, among other things, and the tubes are useful for making rings in jewelry work. The tubes are available in various sizes, and also with a flat top, which is useful for signet rings._**_
 
 
-# _**[video on machine carving](https://www.youtube.com/watch?v=lqAkY9mBA4U)**_
+# _**[#video on machine carving#](https://www.youtube.com/watch?v=lqAkY9mBA4U)**_
 
-_**## How does it work?**_
+## How does it work?
 _****_The WaxRing system is a combination of the 123WaxRing Wizard in the DeskProto CAM software and the 123WaxRing Fixture for your milling machine._****_
 
 _****_The WaxRing fixture offers two clamping planes, with two positioning pins each. Pre-shaped wax disks are available that exactly fit these pins, they can be clamped onto the fixture using one screw. The ring model is then machined from three sides: side 1 and 2 lying flat on the horizontal clamping surface, side 3 (rotation axis machining) on the vertical clamping surface. This is a very easy process with very accurate results._****_
@@ -28,7 +28,7 @@ _****_The system accepts jewelry designs from any 3D CAD system, for instance, R
 _****_Note: the fixture works well with the Roland MDX-40, however on the new MDX-40A the rotation axis is too far to the left, positioning the fixture partially outside the machine's working area._****_
 
 
-# [123Wax Carving machine](https://youtu.be/Oe478m00EFc)
+# [#123Wax Carving machine#](https://youtu.be/Oe478m00EFc)
 
 ![Visuals of the machine](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(3).png)
 # Turbine using wax carving
