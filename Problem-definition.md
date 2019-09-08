@@ -10,6 +10,7 @@
 |08|The machine must be automatic or manually controlled?|Automatic|-|yes|-|
 |09|should machine notify you after completion of carving?|yes|-|yes|-|
 |10|Machines must be portable or not?|it must be portable|yes|-|-|
-|11|do u need lights present in the machine,so you can see the carving?|yes|-|yes|-|
-|12|Do you want holders to hold your soap or you will hold by yourself?| I need holders|-|yes|-|
-|13|
+|11|do u need lights present in the machine, so you can see the carving?|yes|-|yes|-|
+|12|Do you want holders to hold your soap while carving or you will hold by yourself?| I need holders|-|yes|-|
+|13|The soap needs to be adjusted by itself under blade automatically or we have to do it manually?|manually|yes|-|-|
+|14|
