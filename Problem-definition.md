@@ -13,4 +13,4 @@
 |11|do u need lights present in the machine, so you can see the carving properly?|yes|-|yes|-|
 |12|Do you want holders to hold your soap while carving or you will hold by yourself?| I need holders|-|yes|-|
 |13|The soap needs to be adjusted by itself under blade automatically or we have to do it manually?|manually|yes|-|-|
-|14|In how many days the machine should be ready?|40 days|-|-|yes|
+|14|In how many days the machine should be ready?|2 months|-|-|yes|
