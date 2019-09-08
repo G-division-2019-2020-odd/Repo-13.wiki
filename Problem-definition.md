@@ -2,8 +2,14 @@
 |------|-----------------|-------|----------|---------|-----------|
 |01|What must be the cost of the machine|Rs.4000/-|-|-|yes|
 |02|Do you want different colored wax?|single color is enough|yes|-|-|
-|03|Size of the machine|1.5ft*1.5ft|-|-|yes|
+|03|Size of the machine|1.5ft*1.5ft*1.5ft|-|-|yes|
 |04|What you want to carve?| soap|yes|-|-|
-|05|what you want to carve on a soap?|circle or oval|yes|-|-|
-|06|what will be the size of soap you're going to use?|10cm*5cm|-|-|yes|
-|07|
+|05|what you want to carve on a soap?|circle, oval, 'A'|yes|-|-|
+|06|what will be the size of soap you're going to use?|10cm*5cm*2cm|-|-|yes|
+|07|what will be the shape of soap going to be used?|cube|yes|-|-|
+|08|The machine must be automatic or manually controlled?|Automatic|-|yes|-|
+|09|should machine notify you after completion of carving?|yes|-|yes|-|
+|10|Machines must be portable or not?|it must be portable|yes|-|-|
+|11|do u need lights present in the machine,so you can see the carving?|yes|-|yes|-|
+|12|Do you want holders to hold your soap or you will hold by yourself?| I need holders|-|yes|-|
+|13|
