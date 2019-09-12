@@ -55,3 +55,21 @@ Identify the client's objective
 |Portable|0|*|0|1|1|
 |User-friendly|0|0|1|*|1|2|
 |horizontal designing|0|0|0|*|0|
+
+# 1.2. Identify the constraints
+1. Cost of the machine must be around 4000 Rs.
+2. Weight of the machine must be approximately 2-3 kg.
+3. Minimum age required for operating machine: 17
+4. Service period: 1 year.
+5. Dimensions: 2X2X2
+# Version 1.2.
+## Design a wax carving machine for the client which must be safe, portable, user- friendly and vertically designing. The machine must cost around Rs. 4000 and should weigh approximately 2-3 kgs.
+
+# 1.3. Identify the functions.
+1. The battery must be external.
+2. Leftover wax must be collected in a container.
+3. There must be an indication after the completion of the process.
+4. There should be a Bluetooth connection.
+
+# Version1.3.
+## Design a wax carving machine for the client which must be safe, vertically designed, user-friendly and durable. The machine must cost around Rs 4000 and weigh approximately 2-3 kgs. It should have Bluetooth connectivity for the machine to work automatically, indication after the process, the collection must be done in container, it should have two types of patterns and should be aesthetic for view.
