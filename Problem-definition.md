@@ -54,4 +54,4 @@ Identify the client's objective
 |Safe|*|1|1|1|3|
 |Portable|0|*|0|1|1|
 |User-friendly|0|0|1|*|1|2|
-|Vertically designing|0|0|0|*|0|
+|horizontal designing|0|0|0|*|0|
