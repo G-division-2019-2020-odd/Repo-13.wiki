@@ -6,7 +6,7 @@
 |04|What you want to carve?| soap|yes|-|-|
 |05|what you want to carve on a soap?|circle, oval, 'A'|yes|-|-|
 |06|what will be the size of soap you're going to use?|10cm*5cm*2cm|-|-|yes|
-|07|what will be the shape of soap going to be used?|cube|yes|-|-|
+|07|what will be the shape of soap going to be used?|cubiod|yes|-|-|
 |08|The machine must be automatic or manually controlled?|Automatic|-|yes|-|
 |09|should machine notify you after completion of carving?|yes|-|yes|-|
 |10|Machines must be portable or not?|it must be portable|yes|-|-|
@@ -14,4 +14,7 @@
 |12|Do you want holders to hold your soap while carving or you will hold by yourself?| I need holders|-|yes|-|
 |13|The soap needs to be adjusted by itself under blade automatically or we have to do it manually?|manually|yes|-|-|
 |14|In how many days the machine should be ready?|2 months|-|-|yes|
-|15|Do you need the machine to notify when there is need of some maintainace? |yes|-|yes|
+## Following was the information obtained through basic research and client interaction.  
+|sl.no.|observation|requirements|
+|------|-----------|------------|
+|1|what should be the cost of the machine|Rs.4000|
