@@ -30,3 +30,14 @@
 *  Single color wax must be used.
 *  Two types of patterns must be used.
 *  Minimal amount of time should be required for carving.
+Identify the client's objective
+|SL.no|Client's objectives|
+|1|Safe|
+|2|hroizontal designing|
+|3|Portable|
+|4|User-friendly|
+|5|Runs on electricity|
+|6|Soap must be used|
+|7|Single color wax must be used
+8	Types of pattern
+9	Time management
