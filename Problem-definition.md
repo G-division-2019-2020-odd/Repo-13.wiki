@@ -28,7 +28,7 @@
 *  Machine should be user-friendly.
 *  Machine should be portable.
 *  Runs on electricity.
-*  Single color wax must be used.
+*  Soap must be used.
 *  Two types of patterns must be used.
 *  Minimal amount of time should be required for carving.
 
@@ -42,7 +42,6 @@
 |4|User-friendly|
 |5|Runs on electricity|
 |6|Soap must be used|
-|7|Single color wax must be used|
 |8|Types of pattern|
 |9|Time management|
 
@@ -59,20 +58,20 @@
 |horizontal designing|0|0|0|*|0|
 
 # 1.2. Identify the constraints
-1. Cost of the machine must be around 4000 Rs.
+1. The cost of the machine must be around 4000 Rs.
 2. The weight of the machine must be approximately 4-5 kg.
-3. Minimum age required for operating machine: 17
-4. Service period: 1 year.
+3. Minimum age required for operating machine: 1
 5. Dimensions: 1.5X1.5X1.5 Ft
 
 # Version 1.2.
-## Design a wax carving machine for the client which must be safe, portable, user- friendly and vertically designing. The machine must cost around Rs. 4000 and should weigh approximately 2-3 kgs.
+## Design a wax carving machine for the client which must be safe, portable, user- friendly and vertically designing. The machine must cost around Rs. 4000 and should weigh approximately 4-5 kgs.
 
 # 1.3. Identify the functions.
 1. The battery must be external.
 2. Leftover wax must be collected in a container.
 3. There must be an indication after the completion of the process.
-4. There should be a Bluetooth connection.
+4. There must be lights inside the machine to see the carving properly.
+5. Holders must be present in order to hold the Soap tightly.
 
 # Version1.3.
 ## Design a wax carving machine for the client which must be safe, Horizontally designed, user-friendly and durable. The machine must cost around Rs 4000 and weigh approximately 4-5 kgs. It should have Bluetooth connectivity for the machine to work automatically, indication after the process, the collection must be done in a container, it should have two types of patterns and should be aesthetic for view.
