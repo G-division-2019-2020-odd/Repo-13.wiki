@@ -21,4 +21,12 @@
 |1|what should be the cost of the machine|Rs.4000|
 |2|what should be the area covered by the machine|1.5*1.5ft|
 |3|what should be the weight of the machine |4-5 kg| 
-## List of design objectives 
+## List of design objectives
+*  machine should be safe.
+*  machine should be vertically designing.
+*  machine should be user-friendly.
+*  machine should be portable.
+*  runs on electricity.
+*  single color wax must be used.
+*  two types of patterns must be used.
+*  minimal amount of time should be required for carving.
