@@ -14,7 +14,11 @@
 |12|Do you want holders to hold your soap while carving or you will hold by yourself?| I need holders|-|yes|-|
 |13|The soap needs to be adjusted by itself under blade automatically or we have to do it manually?|manually|yes|-|-|
 |14|In how many days the machine should be ready?|2 months|-|-|yes|
+|15|what must be the weight of the machine?|4-5kg|
 ## Following was the information obtained through basic research and client interaction.  
 |sl.no.|observation|requirements|
 |------|-----------|------------|
 |1|what should be the cost of the machine|Rs.4000|
+|2|what should be the area covered by the machine|1.5*1.5ft|
+|3|what should be the weight of the machine |4-5 kg| 
+## List of design objectives 
