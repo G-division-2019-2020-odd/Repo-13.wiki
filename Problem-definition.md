@@ -46,6 +46,12 @@ Identify the client's objective
 
 # Version 1.1.
 
-**Design a wax carving machine for the client which must be safe, portable, user-friendly and vertically designing.**
+### Design a wax carving machine for the client which must be safe, portable, user-friendly and horizontally designing.
 
 ## Pairwise comparison chart(PCC)
+|×|Safe|Portable|User-friendly|horizontal designing|Score|
+|-|----|--------|-------------|--------------------|-----|
+|Safe|*|1|1|1|3|
+|Portable|0|*|0|1|1|
+|User-friendly|0|0|1|*|1|2|
+|Vertically designing|0|0|0|*|0|
