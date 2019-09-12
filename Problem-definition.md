@@ -22,11 +22,11 @@
 |2|what should be the area covered by the machine|1.5*1.5ft|
 |3|what should be the weight of the machine |4-5 kg| 
 ## List of design objectives
-*  machine should be safe.
-*  machine should be vertically designing.
-*  machine should be user-friendly.
-*  machine should be portable.
-*  runs on electricity.
-*  single color wax must be used.
-*  two types of patterns must be used.
-*  minimal amount of time should be required for carving.
+*  Machine should be safe.
+*  Machine should be horizontal designing.
+*  Machine should be user-friendly.
+*  Machine should be portable.
+*  Runs on electricity.
+*  Single color wax must be used.
+*  Two types of patterns must be used.
+*  Minimal amount of time should be required for carving.
