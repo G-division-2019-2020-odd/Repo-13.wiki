@@ -43,3 +43,9 @@ Identify the client's objective
 |7|Single color wax must be used|
 |8|Types of pattern|
 |9|Time management|
+
+# Version 1.1.
+
+**Design a wax carving machine for the client which must be safe, portable, user-friendly and vertically designing.**
+
+## Pairwise comparison chart(PCC)
