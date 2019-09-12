@@ -31,6 +31,7 @@
 *  Two types of patterns must be used.
 *  Minimal amount of time should be required for carving.
 Identify the client's objective
+
 |SL.no|Client's objectives|
 |-----|-------------------|
 |1|Safe|
