@@ -48,14 +48,13 @@
 5. Dimensions: 1.5X1.5X1.5 Ft
 
 # Version 1.2.
-## Design a wax carving machine for the client which must be safe, portable, user- friendly and vertically designing. The machine must cost around Rs. 4000 and should weigh approximately 4-5 kgs.
+## Design a wax carving machine for the client which must be safe, portable, user- friendly and compact in design. The machine must cost around Rs. 4000 and should weigh approximately 4-5 kgs.
 
 # 1.3. Identify the functions.
-1. The battery must be external.
-2. Leftover wax must be collected in a container.
-3. There must be an indication after the completion of the process.
-4. Machine throws in enough light to see the carving properly.
-5. Machine holds the soap firmly while it is being carved for maximum precision 
+1. The machine should be automatic.
+2. There must be an indication after the completion of the process.
+3. Machine should provide lights to see carving properly(when required).
+4. Machine holds the soap firmly while it is being carved for maximum precision.
 
 # Version1.3.
-## Design a machine that is user-friendly, safe, portable and compact to use. 
+## Design a machine that is user-friendly, safe, portable and compact to use.
