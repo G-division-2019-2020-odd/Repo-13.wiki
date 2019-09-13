@@ -38,7 +38,7 @@
 |-|----|--------|-------------|--------------------|-----|
 |Safe|*|1|1|1|3|
 |Portable|0|*|0|1|1|
-|User-friendly|0|0|1|*|1|2|
+|User-friendly|0|1|*|1|2|
 |compact design|0|0|0|*|0|
 
 # 1.2. Identify the constraints
