@@ -16,12 +16,6 @@
 |14|In how many days the machine should be ready?|2 months|-|-|yes|
 |15|what must be the weight of the machine?|4-5kg|
 |16|Do you need a shuttable door for safety while the machine is working|yes|-|yes|-| 
-## Following was the information obtained through basic research and client interaction.  
-|sl.no.|observation|requirements|
-|------|-----------|------------|
-|1|what should be the cost of the machine|Rs.4000|
-|2|what should be the area covered by the machine|1.5X1.5X1.5ft|
-|3|what should be the weight of the machine |4-5 kg| 
 
 ## List of design objectives
 *  Machine should be safe.
