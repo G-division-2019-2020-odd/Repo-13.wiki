@@ -15,6 +15,7 @@
 |13|The soap needs to be adjusted by itself under blade automatically or we have to do it manually?|manually|yes|-|-|
 |14|In how many days the machine should be ready?|2 months|-|-|yes|
 |15|what must be the weight of the machine?|4-5kg|
+|16|Do you need a shuttable door for safety while the machine is working|yes|-|yes|-| 
 ## Following was the information obtained through basic research and client interaction.  
 |sl.no.|observation|requirements|
 |------|-----------|------------|
@@ -24,43 +25,26 @@
 
 ## List of design objectives
 *  Machine should be safe.
-*  Machine should be horizontal designing.
 *  Machine should be user-friendly.
 *  Machine should be portable.
-*  Runs on electricity.
-*  Soap must be used.
-*  Two types of patterns must be used.
-*  Minimal amount of time should be required for carving.
-
-# Identify the client's objective
-
-|SL.no|Client's objectives|
-|-----|-------------------|
-|1|Safe|
-|2|hroizontal designing|
-|3|Portable|
-|4|User-friendly|
-|5|Runs on electricity|
-|6|Soap must be used|
-|8|Types of pattern|
-|9|Time management|
+* The machine should be compact.
 
 # Version 1.1.
 
 ### Design a wax carving machine for the client which must be safe, portable, user-friendly and horizontally designing.
 
 ## Pairwise comparison chart(PCC)
-|×|Safe|Portable|User-friendly|horizontal designing|Score|
+|×|Safe|Portable|User-friendly|compact design|Score|
 |-|----|--------|-------------|--------------------|-----|
 |Safe|*|1|1|1|3|
 |Portable|0|*|0|1|1|
 |User-friendly|0|0|1|*|1|2|
-|horizontal designing|0|0|0|*|0|
+|compact design|0|0|0|*|0|
 
 # 1.2. Identify the constraints
 1. The cost of the machine must be around 4000 Rs.
 2. The weight of the machine must be approximately 4-5 kg.
-3. Minimum age required for operating machine: 1
+3. Minimum age required for operating machine: 17
 5. Dimensions: 1.5X1.5X1.5 Ft
 
 # Version 1.2.
