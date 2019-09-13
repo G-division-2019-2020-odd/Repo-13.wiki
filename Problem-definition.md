@@ -17,7 +17,7 @@
 |15|what must be the weight of the machine?|4-5kg|
 |16|Do you need a shuttable door for safety while the machine is working|yes|-|yes|-| 
 
-## List of design objectives
+## 1.1 List of design objectives
 *  Machine should be safe.
 *  Machine should be user-friendly.
 *  Machine should be portable.
