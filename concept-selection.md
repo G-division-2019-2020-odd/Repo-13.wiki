@@ -23,5 +23,6 @@
 
 # Glass box 
 **_Representation of functions and sub-functions working in a system_**
+![glass box](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(28).png)
 
 
