@@ -14,8 +14,10 @@
 ## list of functions.
 1. Indication after completion of the carving.
 2. holding of wax using holders.
-3. should detect waste material after carving.
+3. should clean waste material after carving.
 4. analyzing the design chosen by the user.
 5. carving out the design.
-6. collecting waste produced after carving.
+
+# function tree 
+
 
