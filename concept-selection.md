@@ -8,4 +8,4 @@
 |choosing a design(data)|machine carves desired shape|
 |wax (material)|indication or notification|
 
-
+# Black box 
