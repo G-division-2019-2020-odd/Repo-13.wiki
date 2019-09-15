@@ -23,3 +23,11 @@
 |----|------|
 |switching the power button|stop taking power supply|
 ||indication of turn off|
+
+## Inputs and outputs of the system.
+|inputs|outputs|
+|------|-------|
+|Electricity(power supply|machine ready to carve|
+|choosing design|machine carves desired shape|
+
+## Black box 
