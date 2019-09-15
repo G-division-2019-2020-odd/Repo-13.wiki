@@ -19,5 +19,7 @@
 5. carving out the design.
 
 # function tree 
+![function tree](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(27).png)
 
+# 
 
