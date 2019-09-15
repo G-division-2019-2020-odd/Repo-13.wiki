@@ -2,7 +2,7 @@
 |------|-----------------|-------|----------|---------|-----------|
 |01|What must be the cost of the machine|Rs.4000/-|-|-|yes|
 |02|Do you want different colored wax?|single color is enough|yes|-|-|
-|03|Size of the machine|1.5X1.5X1.5|-|-|yes|
+|03|Size of the machine|1.5X1.5X1.5 ft|-|-|yes|
 |04|What you want to carve?| soap|yes|-|-|
 |05|what you want to carve on a soap?|circle, oval, 'A'|yes|-|-|
 |06|what will be the size of soap you're going to use?|10cmX5cmX2cm|-|-|yes|
@@ -51,4 +51,4 @@
 4. Machine holds the soap firmly while it is being carved for maximum precision.
 
 # Version1.3.
-## Design a machine that is user-friendly, safe, portable and compact to use.
+## Design a machine that is user-friendly, safe, portable and compact to use. It should be of dimensions 1.5X1.5X1.5 ft, should weigh approximately 4-5kgs max.it should be automatic, should indicate or notify after completion of carving.machine should be clean and must collect waste materials of wax in a container. this machine has to be manufactured in a span of two months and should be durable for at least 8-10hrs.
