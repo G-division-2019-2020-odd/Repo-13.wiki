@@ -12,5 +12,10 @@
 ![black box](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(26).png)
 
 ## list of functions.
-1. 
+1. Indication after completion of the carving.
+2. holding of wax using holders.
+3. should detect waste material after carving.
+4. analyzing the design chosen by the user.
+5. carving out the design.
+6. collecting waste produced after carving.
 
