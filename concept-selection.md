@@ -11,3 +11,6 @@
 # Black box 
 ![black box](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(26).png)
 
+## list of functions.
+1. 
+
