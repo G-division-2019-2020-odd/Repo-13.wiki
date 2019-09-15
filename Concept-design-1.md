@@ -27,7 +27,15 @@
 ## Inputs and outputs of the system.
 |inputs|outputs|
 |------|-------|
-|Electricity(power supply|machine ready to carve|
-|choosing design|machine carves desired shape|
+|Electricity(energy)|machine ready to carve|
+|choosing a design(data)|machine carves desired shape|
+|wax (material)|indication or notification|
 
-## Black box 
+# Black box 
+
+
+
+
+
+
+
