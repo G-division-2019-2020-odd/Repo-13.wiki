@@ -34,7 +34,7 @@
 |04|Detecting|IR sensors|capacitive sensor|RADAR|LASER detector|
 |05|Moving mechanisms|Belts drives|Gear drives|Pinion and Rack|Ball bearings|
 |06|Storage|glass vessel|plastic trays|metal plates|beaker|
-|07|Cleaning|brush|sponge|sweeper|cloth|
+|07|Cleaning|brush|Removable pad|sweeper|cloth|
 
 # conceptual designs
 
