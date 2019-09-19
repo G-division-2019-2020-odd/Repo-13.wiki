@@ -29,7 +29,7 @@ _**Design a machine that is user-friendly, safe, portable and compact to use. It
 |Sl.no.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|---------|------|------|------|------|
 |01|Indication of process completion|Led lights|Beep sound|LCD|Mobile notification|
-|02|Holding wax|clips|cuboidal tightening box|hydraulics arm holders|vertically holding support|
+|02|Holding wax|clips|cuboidal tightening box|cylindrical clips|vertical support holder|
 |03|carving |sharp blades|rotating screws|dc motors|stepper motors|
 |04|Detecting|IR sensors|presure sensor|ultrasonic densor|temperature sensor|
 |05|Movement|Belts drives|Gear drives|Pinion and Rack|Ball bearings|
