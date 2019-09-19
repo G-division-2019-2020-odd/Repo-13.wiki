@@ -1,10 +1,10 @@
 # PROBLEM DEFINITION
-## Design a machine that is user-friendly, safe, portable and compact to use. It should be of dimensions 1.5X1.5X1.5 ft, should weigh approximately 4-5kgs max.it should be automatic, should indicate or notify after completion of carving.machine should be clean and must collect waste materials of wax in a container. this machine has to be manufactured in two months and should be durable for at least 8-10hrs.
+_**Design a machine that is user-friendly, safe, portable and compact to use. It should be of dimensions 1.5X1.5X1.5 ft, should weigh approximately 4-5kgs max.it should be automatic, should indicate or notify after completion of carving.machine should be clean and must collect waste materials of wax in a container. this machine has to be manufactured in two months and should be durable for at least 8-10hrs.**_
 
 ## Inputs and outputs of the system.
 |inputs|outputs|
 |------|-------|
-|Electricity(energy)|machine ready to carve|
+|Electricity(energy)|Heat and sound |
 |choosing a design(data)|machine carves desired shape|
 |wax (material)|indication or notification|
 
@@ -14,7 +14,7 @@
 ## list of functions.
 1. Indication after completion of the carving.
 2. holding of wax using holders.
-3. should clean waste material after carving.
+3. cleaning of waste material after carving.
 4. analyzing the design chosen by the user.
 5. carving out the design.
 
@@ -31,8 +31,8 @@
 |01|Indication of process completion|Led lights|Beep sound|LCD|Mobile notification|
 |02|Holding wax|clips|cuboidal tightening box|hydraulics arm holders|vertically holding support|
 |03|carving |sharp blades|rotating screws|dc motors|stepper motors|
-|04|Detecting|IR sensors|capacitive sensor|RADAR|LASER detector|
-|05|Moving mechanisms|Belts drives|Gear drives|Pinion and Rack|Ball bearings|
+|04|Detecting|IR sensors|presure sensor|ultrasonic densor|temperature sensor|
+|05|Movement|Belts drives|Gear drives|Pinion and Rack|Ball bearings|
 |06|Storage|glass vessel|plastic trays|metal plates|beaker|
 |07|Cleaning|brush|Removable pad|sweeper|cloth|
 
