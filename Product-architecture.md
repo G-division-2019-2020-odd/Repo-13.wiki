@@ -14,7 +14,12 @@
 
 # PUGH chart
 |objectives|design 1|design 2|design 3|design 4|
+|----------|--------|--------|--------|--------|
 |safety|||||
 |User-friendly|||||
 |compact design|||||
 |portable||||| 
+|+score|||||
+|-score|||||
+|total|||||
+### The best concept selected is ____________ 
