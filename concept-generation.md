@@ -9,7 +9,7 @@ _**Design a machine that is user-friendly, safe, portable and compact to use. It
 |wax (material)|indication or notification|
 
 # Black box 
-![black box](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(38).png)
+![black box](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(31).png)
 
 ## list of functions.
 1. Indication after completion of the carving.
