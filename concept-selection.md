@@ -1,9 +1,6 @@
 # PROBLEM DEFINITION
 ## Design a machine that is user-friendly, safe, portable and compact to use. It should be of dimensions 1.5X1.5X1.5 ft, should weigh approximately 4-5kgs max.it should be automatic, should indicate or notify after completion of carving.machine should be clean and must collect waste materials of wax in a container. this machine has to be manufactured in two months and should be durable for at least 8-10hrs.
 
-# Use case diagram
-![use diagrm](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/user%20case%20diagram.png)
-
 ## 1. Turning on the machine.
 |User|system|
 |----|------|
@@ -30,11 +27,6 @@
 |Electricity(energy)|machine ready to carve|
 |choosing a design(data)|machine carves desired shape|
 |wax (material)|indication or notification|
-
-
-
-
-
 
 
 
