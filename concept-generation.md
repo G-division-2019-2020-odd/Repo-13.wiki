@@ -36,5 +36,5 @@ _**Design a machine that is user-friendly, safe, portable and compact to use. It
 |06|Storage|glass vessel|plastic trays|metal plates|beaker|
 |07|Cleaning|brush|Removable pad|sweeper|cloth|
 
-# conceptual designs
-
+# Designs
+### Design 1
