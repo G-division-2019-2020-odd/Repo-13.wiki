@@ -5,30 +5,30 @@
 ## Interaction deatils of subsystems
 | | |holding unit|indication unit|detection unit|
 |-|-|------------|---------------|--------------|
-|Carving unit|Energy||||
-||Data||||
-||Material||||
-||Spatial||||
+|Carving unit|Energy|yes|yes|yes|
+||Data|no|no|yes|
+||Material|yes|no|yes|
+||Spatial|yes|no|no|
 
 
 | | |carving unit|indication unit|detection unit|
 |-|-|------------|---------------|--------------|
-|holding unit|Energy||||
-||Data||||
-||Material||||
-||Spatial||||
+|holding unit|Energy|no|no|no|
+||Data|no|no|yes|
+||Material|yes|no|no|
+||Spatial|yes|no|no|
 
 
 | | |holding unit|carving unit|detection unit|
 |-|-|------------|---------------|--------------|
-|indication unit|Energy||||
-||Data||||
-||Material||||
-||Spatial||||
+|indication unit|Energy|no|no|yes|
+||Data|no|no|yes|
+||Material|no|no|no|
+||Spatial|no|no|no|
 
 | | |holding unit|indication unit|carving unit|
 |-|-|------------|---------------|--------------|
-|detection unit|Energy||||
-||Data||||
-||Material||||
-||Spatial||||
+|detection unit|Energy|no|no|no|
+||Data|yes|yes|yes|
+||Material|no|no|no|
+||Spatial|no|no|no|
