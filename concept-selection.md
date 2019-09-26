@@ -7,10 +7,10 @@
 ## Weightage of stated objectives 
 |Objectives|Weightage|
 |----------|---------|
-|safety||
-|User-friendly||
-|portability||
-|compact||
+|safety|8|
+|User-friendly|7|
+|portability|6|
+|compact|3|
 
 # PUGH chart
 |objectives|design 1|design 2|design 3|design 4|
