@@ -10,21 +10,28 @@
 ||Material|yes|no|yes|
 ||Spatial|yes|no|no|
 
+* When the switch is turned on the power supply is connected to the carving unit , further which supplies energy to other subsystems.
+* carving unit sends signals to the detection unit.
+* carving on wax is possible by interaction material between carving unit and holding unit.
+* carving unit and holding unit both share the spatial arrangement for carving.
 
 | | |carving unit|indication unit|detection unit|
 |-|-|------------|---------------|--------------|
 |holding unit|Energy|no|no|no|
 ||Data|no|no|yes|
 ||Material|yes|no|no|
-||Spatial|yes|no|no|
+||Spatial|yes|no|no|*
 
+* holding unit sends signals to the detection unit.
 
 | | |holding unit|carving unit|detection unit|
 |-|-|------------|---------------|--------------|
-|indication unit|Energy|no|no|yes|
+|indication unit|Energy|no|no|no|
 ||Data|no|no|yes|
 ||Material|no|no|no|
 ||Spatial|no|no|no|
+
+* data is shared between indication and detection unit.
 
 | | |holding unit|indication unit|carving unit|
 |-|-|------------|---------------|--------------|
@@ -32,3 +39,5 @@
 ||Data|yes|yes|yes|
 ||Material|no|no|no|
 ||Spatial|no|no|no|
+
+* detection unit sends signals for proper working for subsystems.
