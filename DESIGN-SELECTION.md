@@ -55,10 +55,10 @@ _**Design a machine that is user-friendly, safe, portable and compact to use. It
 ## Weightage of stated objectives 
 |Objectives|Weightage|
 |----------|---------|
-|safety|8|
-|User-friendly|7|
-|portability|6|
-|compact|3|
+|safety|10|
+|User-friendly|8|
+|portability|7|
+|compact|6|
 
 # PUGH chart
 |objectives|design 1|design 2|design 3|design 4|
