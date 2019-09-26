@@ -31,7 +31,7 @@ _**Design a machine that is user-friendly, safe, portable and compact to use. It
 |01|Indication of process completion|Led lights|Beep sound|LCD|Mobile notification|
 |02|Holding wax|clips|cuboidal tightening box|cylindrical clips|vertical support holder|
 |03|carving |sharp blades|strong needles|dc motors|stepper motors|
-|04|Detecting|IR sensors|presure sensor|ultrasonic densor|temperature sensor|
+|04|Detecting|IR sensors|presure sensor|ultrasonic sensor|temperature sensor|
 |05|Movement|Belts drives|Gear drives|Pinion and Rack|Ball bearings|
 |06|Storage|glass vessel|plastic trays|metal plates|beaker|
 |07|Cleaning|brush|Removable pad|sweeper|cloth|
