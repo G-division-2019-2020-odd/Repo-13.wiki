@@ -63,11 +63,11 @@ _**Design a machine that is user-friendly, safe, portable and compact to use. It
 # PUGH chart
 |objectives|design 1|design 2|design 3|design 4|
 |----------|--------|--------|--------|--------|
-|safety|||||
-|User-friendly|||||
-|compact design|||||
-|portable||||| 
-|+score|||||
-|-score|||||
-|total|||||
-### The best concept selected is ____________ 
+|safety|+|++|+|datum|
+|User-friendly|+|+|++|datum|
+|compact design|0|0|+|datum|
+|portable|+|0|+|datum| 
+|+score|24+|28+|39+|0|
+|-score|0|0|0|0|
+|total|24+|28+|39+|0|
+### The best design selected is : DESIGN 3 
