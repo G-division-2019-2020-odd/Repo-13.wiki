@@ -39,12 +39,20 @@ _**Design a machine that is user-friendly, safe, portable and compact to use. It
 # Designs
 ### Design 1
 ![adarsh design](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(39).png)
+Here motor remains constant without moving and the holder moves in the circular path so that the circle is carved on wax or soap.
+There is safety glass covered on it so that to avoid injuries of users.
+TO detect materials and carving and other work, sensors are used and for movement of parts rack and pinion and spur gears are being used in this machine
 ### Design 2
 ![sdhfjsj](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(40).png)
+In this machine, the motor moves in the horizontal and vertical direction at a time and the holder remains fixed.
+in this machine, the bars and motors are used for movement. The flip glass is used for safety purposes.
+potentiometer is used to control the speed of the motor carving.
 ### Design 3
 ![ksfjbjh](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(41).png)
+The holder can move in a plane and motor moves only in one direction i.e, up and down.
 ### Design 4
 ![bsdkmglfk](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/Screenshot%20(42).png)
+the machine can move in three directions. stepper motors are used for the movement of motors. cylindrical clips are used for holding the soap. works under rack and pinion mechanism.
 
 # Below are the identified and prioritized objectives.
 1. Safety 
