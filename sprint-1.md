@@ -23,3 +23,5 @@ and the stepper motor rotation needs to be adjusted in such a way that in 2.8 st
 ### sprint building
 
 ### sprint testing
+![ghg](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/holding.jpeg)
+[click and open video](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/holding.mp4)
