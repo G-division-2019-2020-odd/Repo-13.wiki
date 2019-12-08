@@ -16,12 +16,13 @@ and the stepper motor rotation needs to be adjusted in such a way that in 2.8 st
 |02|y-axis platform|foam board|196 cm-sq For placing the x-axis stage and stepper motor |1|By cutting foam board|
 |03|stepper motors and drivers|-|used for movement of stages|2|-|
 |04|racks and pinions|plactic|used for movement of stages|2|-|
-|05|Aluminium angle bar|aluminium|used for making free path for movement of stages|2|cutting|
+|05|Aluminium angle bar| aluminum |used for making a free path for movement of stages|2|cutting|
 |06|bolts and nuts|metals|(M3)fixing clamps and motors|20|-|
 ### 3D-Design 
 ![holding unit](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/holding%20unit%20design.png)
 ### sprint building
-
+first, take the y-axis platform and place it between angle bars which act as rails for feasible movement .later fix rack to the platform in the horizontal direction and pinion needs to be fixed to the stepper motor.
+second, fix the x-axis platform in the same way on the y-axis platform.
 ### sprint testing
 ![ghg](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/holding.jpeg)
 [click and open video](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/holding.mp4)
