@@ -1,1 +1,2 @@
-..
+# sprint planning
+This sprint moves on rack and pinion mechanism. initially, a stage needs to be built for the movement of the carving motor fixed in the stage along the z-axis. rack and pinions need two be fixed in such a way that proper linear movement takes place. and the stepper motor rotation needs to be adjusted in such a way that in 2.8 steps it moves 1 mm distance.
