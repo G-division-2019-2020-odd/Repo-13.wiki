@@ -10,6 +10,13 @@ and the stepper motor rotation needs to be adjusted in such a way that in 2.8 st
 ### Circuit design.
   ![c unit circuit](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/h%20unit.png)
 ### Bill of materials
-
+|sl.no|Part name|materials used|Discription about parts|Quantity|Fabrication|
+|-----|---------|--------------|-----------------------|--------|-----------|
+|01|x-axis platform|foam board|100 cm-sq For placing the material|1|By cutting foam board|
+|02|y-axis platform|foam board|196 cm-sq For placing the x-axis stage and stepper motor |1|By cutting foam board|
+|03|stepper motors and drivers|-|used for movement of stages|2|-|
+|04|racks and pinions|plactic|used for movement of stages|2|-|
+|05|Aluminium angle bar|aluminium|used for making free path for movement of stages|2|cutting|
+|06|bolts and nuts|metals|(3mm)fixing clamps and motors|20|-|
 ### 3D-Design 
 ![holding unit](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/holding%20unit%20design.png)
