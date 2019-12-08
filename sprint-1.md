@@ -17,6 +17,6 @@ and the stepper motor rotation needs to be adjusted in such a way that in 2.8 st
 |03|stepper motors and drivers|-|used for movement of stages|2|-|
 |04|racks and pinions|plactic|used for movement of stages|2|-|
 |05|Aluminium angle bar|aluminium|used for making free path for movement of stages|2|cutting|
-|06|bolts and nuts|metals|(3mm)fixing clamps and motors|20|-|
+|06|bolts and nuts|metals|(M3)fixing clamps and motors|20|-|
 ### 3D-Design 
 ![holding unit](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/holding%20unit%20design.png)
