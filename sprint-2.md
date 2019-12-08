@@ -13,10 +13,12 @@ This sprint moves on rack and pinion mechanism. initially, a stage needs to be b
 |05|Aluminium rods| aluminum |used for stability and free movement of stage|2|cutting|
 |06|bolts and nuts|metals|(M3)fixing clamps and motors|20|-|
 ### 3D-Design 
-![holding unit](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/holding%20unit%20design.png)
+![dfsdf](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/carving%20unit%20design.png)
 ### sprint building
-first, take the y-axis platform and place it between angle bars which act as rails for feasible movement .later fix rack to the platform in the horizontal direction and pinion needs to be fixed to the stepper motor.
-second, fix the x-axis platform in the same way on the y-axis platform.
+first, take the z-axis platform and make three holes in it.
+1 for fixing motor.2 for fixing aluminum rods.
+then make two stands using foam board for fixing and providing support for aluminum rods and platform.
+arrange them in a way shown down
 ### sprint testing
-![ghg](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/holding.jpeg)
-[click and open video](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/holding.mp4
+![dcs](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/carve.png)
+[click and see video](https://github.com/G-division-2019-2020-odd/Repo-13/blob/master/WhatsApp%20Video%202019-12-07%20at%2019.13.53.mp4)
